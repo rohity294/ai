@@ -65,7 +65,8 @@ html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-
 .prov-microsoft{--accent-stripe:#0078d4}
 .prov-oracle{--accent-stripe:#ff2d2d}
 .prov-google{--accent-stripe:#4285f4}
-.prov-scrumalliance{--accent-stripe:#f5a623}
+.prov-scrum-org{--accent-stripe:#f5a623}
+.prov-project-management-institute{--accent-stripe:#4b2a85}
 .prov-comptia{--accent-stripe:#00a3c4}
 .prov-anthropic{--accent-stripe:#d97757}
 .meta{display:flex;gap:10px;margin-top:12px;font-size:13px;color:var(--muted)}
