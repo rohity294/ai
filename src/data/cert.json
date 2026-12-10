@@ -5,8 +5,12 @@
   {"id": "m3", "name": "Microsoft 365 Certified: Copilot and Agent Administration Fundamentals", "provider": "Microsoft", "desc": "Foundational skills for administering Microsoft 365 Copilot and support agent tooling."},
   {"id": "m4", "name": "Microsoft Certified: Azure Developer Associate", "provider": "Microsoft", "desc": "Developing, deploying, and maintaining cloud applications and services on Microsoft Azure."},
   {"id": "m5", "name": "Microsoft Certified: DevOps Engineer Expert", "provider": "Microsoft", "desc": "Designing and implementing DevOps practices to deliver and monitor applications on Azure."},
-  
+
+  {"id": "a7", "name": "Claude Certified Architect Professional", "provider": "Anthropic", "desc": "Advanced expertise in designing, architecting, and scaling production solutions with Claude.", "featured": true},
   {"id": "a1", "name": "Claude Certified Architect Foundations", "provider": "Anthropic", "desc": "Foundational knowledge for designing and architecting solutions with Claude.", "featured": true},
+  {"id": "a10", "name": "Claude Certified Developer - Professional", "provider": "Anthropic", "desc": "Advanced skills for building, integrating, and deploying production applications with Claude."},
+  {"id": "a8", "name": "Claude Certified Developer - Foundations", "provider": "Anthropic", "desc": "Foundational skills for building and integrating applications with Claude."},
+  {"id": "a9", "name": "Claude Certified Associate - Foundations", "provider": "Anthropic", "desc": "Foundational knowledge of Claude's capabilities and effective, responsible use of AI."},
   {"id": "a2", "name": "Introduction to Model Context Protocol", "provider": "Anthropic", "desc": "Introduction to Model Context Protocol concepts and connecting AI assistants to tools and data."},
   {"id": "a3", "name": "Certificate of completion: Introduction to agent skills", "provider": "Anthropic", "desc": "Completion of an introductory course on building and using agent skills."},
   {"id": "a4", "name": "Claude Code in Action", "provider": "Anthropic", "desc": "Practical skills for using Claude Code in software development workflows."},
@@ -18,7 +22,10 @@
 
   {"id": "g1", "name": "Google Cloud Professional Developer", "provider": "Google", "desc": "Designing, building, and managing scalable applications on Google Cloud Platform."},
 
-  {"id": "s1", "name": "Professional Scrum Master", "provider": "ScrumAlliance", "desc": "Mastery of Scrum principles and facilitation of Scrum teams in the Scrum Master role."},
+  {"id": "s1", "name": "Professional Scrum Master I (PSM I)", "provider": "Scrum.org", "desc": "Mastery of Scrum principles and facilitation of Scrum teams in the Scrum Master role."},
+
+  {"id": "p1", "name": "Fundamentals of Agile Project Management", "provider": "Project Management Institute", "desc": "Core Agile principles, iterative delivery, and adaptive project management practices."},
+  {"id": "p2", "name": "Fundamentals of Waterfall Project Management", "provider": "Project Management Institute", "desc": "Core predictive (Waterfall) project management practices across the project life cycle."},
 
   {"id": "c1", "name": "CompTIA Virtual Trainer", "provider": "CompTIA", "desc": "Skills for delivering technical training and virtual instruction aligned to CompTIA standards."}
 ]
